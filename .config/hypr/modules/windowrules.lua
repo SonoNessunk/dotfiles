@@ -85,6 +85,15 @@ hl.window_rule({
 	float = true,
 })
 
+hl.window_rule({
+	name = "Bluetooth TUI",
+	match = {
+		class = "floating-bluetui",
+		title = "bluetui"
+	},
+	float = true,
+})
+
 hl.workspace_rule({
     workspace = "2",
     persistent = true,

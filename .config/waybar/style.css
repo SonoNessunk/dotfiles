@@ -1,9 +1,9 @@
 * {
     border: none;
     border-radius: 0;
-    font-family: "JetBrainsMono Nerd Font", "Roboto", sans-serif;
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
     font-weight: bold;
-    font-size: 12px;
+    font-size: 14px;
     min-height: 0;
 }
 
@@ -12,27 +12,40 @@ window#waybar {
 }
 
 /* Base Style */
-#temperature,
+#tray,
 #clock,
 #pulseaudio,
+#bluetooth,
 #network,
 #battery,
+#custom-launcher,
 #custom-notification {
     background-color: #242424;
-    padding: 2px 8px;
+    padding: 2px 10px;
     margin: 2px 3px;
-    border-radius: 12px;
+    border-radius: 8px;
     color: #dcdcdc;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#custom-launcher:hover,
+#pulseaudio:hover,
+#bluetooth:hover,
+#network:hover,
+#custom-notification:hover {
+    background-color: #333333;
+    color: #ffffff;
 }
 
 /* Arch Icon */
 #custom-launcher {
-    background-color: #242424;
     color: #ffffff;
-    padding: 2px 8px;
-    margin: 2px 3px;
-    border-radius: 12px;
-    min-width: 16px;
+    font-size: 14px;
+    padding: 2px 12px 2px 9px;
+}
+
+#custom-notification {
+    padding: 2px 11px 2px 9px;
 }
 
 /* Workspaces */
@@ -40,20 +53,29 @@ window#waybar {
     background-color: transparent;
     padding: 0px;
     margin: 2px 3px;
-    border: none;
 }
 
 #workspaces button {
-    padding: 2px 8px;
+    padding: 2px 9px;
     margin: 0 2px;
-    border-radius: 12px;
+    border-radius: 8px;
     color: #707070;
     background-color: #242424;
-    border: none;
+    transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+    background-color: #333333;
+    color: #dcdcdc;
 }
 
 #workspaces button.active {
     background-color: #dcdcdc;
+    color: #121212;
+}
+
+#workspaces button.urgent {
+    background-color: #e06c75;
     color: #121212;
 }
 
@@ -62,18 +84,32 @@ window#waybar {
     color: #e0e0e0;
 }
 
-#pulseaudio {
-    color: #dcdcdc;
+#pulseaudio.muted,
+#network.disconnected {
+    color: #707070;
 }
 
-#network {
-    color: #dcdcdc;
+#battery.charging,
+#battery.plugged {
+    color: #98c379;
 }
 
-#battery {
-    color: #dcdcdc;
+#battery.warning:not(.charging) {
+    color: #e5c07b;
 }
 
-#custom-notification {
-    color: #cccccc;
+#battery.critical:not(.charging) {
+    background-color: #e06c75;
+    color: #121212;
+}
+
+tooltip {
+    background-color: #242424;
+    border: 1px solid #383838;
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: #dcdcdc;
+    padding: 4px 8px;
 }
