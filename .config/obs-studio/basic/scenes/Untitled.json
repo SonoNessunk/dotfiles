@@ -70,7 +70,7 @@
                 "versioned_id": "expander_filter",
                 "settings": {
                     "ratio": 3.0,
-                    "threshold": -35.0,
+                    "threshold": -40.2,
                     "attack_time": 1,
                     "release_time": 500,
                     "output_gain": 2.0
@@ -378,9 +378,11 @@
             "versioned_id": "input-overlay",
             "settings": {
                 "io.input_source": "This computer",
-                "io.controller_id": "0 SHANWAN Android Gamepad - Game Controller",
+                "io.controller_id": "Xbox 360 Controller - XBox 360 Controller",
                 "io.overlay_image": "/usr/share/obs/obs-plugins/input-overlay/presets/xbox-controller/xbox-controller.png",
-                "io.layout_file": "/usr/share/obs/obs-plugins/input-overlay/presets/xbox-controller/xbox-controller.json"
+                "io.layout_file": "/usr/share/obs/obs-plugins/input-overlay/presets/xbox-controller/xbox-controller.json",
+                "io.use_evdev": false,
+                "linear_alpha": true
             },
             "mixers": 0,
             "sync": 0,
@@ -515,7 +517,7 @@
             "id": "pipewire-screen-capture-source",
             "versioned_id": "pipewire-screen-capture-source",
             "settings": {
-                "RestoreToken": "1xqghpdPFXRjB8LQqEiSrA"
+                "RestoreToken": "rz6sdv2Yu0_h73yvqJ6Q8Q"
             },
             "mixers": 0,
             "sync": 0,
@@ -542,7 +544,7 @@
             "id": "pipewire-screen-capture-source",
             "versioned_id": "pipewire-screen-capture-source",
             "settings": {
-                "RestoreToken": "5hy2zqXhZUL7e2lmB857WQ"
+                "RestoreToken": "dC1UQ2Sgu6_SFX0_BYA6wA"
             },
             "mixers": 0,
             "sync": 0,
@@ -1532,7 +1534,7 @@
                     {
                         "name": "Input Overlay",
                         "source_uuid": "837be09c-8fe5-44ef-bd08-8b5acc3941c0",
-                        "visible": false,
+                        "visible": true,
                         "locked": false,
                         "rot": 0.0,
                         "scale_ref": {
@@ -1627,12 +1629,19 @@
             "name": "Condivisa"
         }
     ],
-    "current_scene": "Desktop 1",
-    "current_program_scene": "Desktop 1",
+    "current_scene": "Generale",
+    "current_program_scene": "Generale",
     "canvases": [],
     "current_transition": "Slide Right",
     "transition_duration": 300,
     "transitions": [
+        {
+            "name": "Slide Right",
+            "id": "slide_transition",
+            "settings": {
+                "direction": "left"
+            }
+        },
         {
             "name": "Slide Left",
             "id": "slide_transition",
@@ -1644,13 +1653,6 @@
             "name": "Stinger",
             "id": "obs_stinger_transition",
             "settings": {}
-        },
-        {
-            "name": "Slide Right",
-            "id": "slide_transition",
-            "settings": {
-                "direction": "left"
-            }
         }
     ],
     "quick_transitions": [
