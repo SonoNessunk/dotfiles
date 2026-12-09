@@ -34,6 +34,12 @@ hl.window_rule({
 })
 
 hl.window_rule({
+	name = "NetworkManager Connection Editor",
+	match = { class = "nm-connection-editor" },
+	float = true,
+})
+
+hl.window_rule({
 	name = "Peazip",
 	match = { class = "peazip" },
 	float = true,
@@ -60,6 +66,12 @@ hl.window_rule({
 hl.window_rule({
 	name = "Thunar Rename Dialog",
 	match = { title = "^Rename.*" },
+	float = true,
+})
+
+hl.window_rule({
+	name = "Thunar Trash",
+	match = { title = "^Trash.*" },
 	float = true,
 })
 

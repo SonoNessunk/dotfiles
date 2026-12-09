@@ -48,7 +48,7 @@
         "format-icons": {
             "default": ["󰕿", "󰖀", "󰕾"]
         },
-        "on-click": "uwsm app -- pavucontrol",
+        "on-click": "pkill -x pavucontrol || uwsm app -- pavucontrol",
         "on-click-right": "pactl set-sink-mute @DEFAULT_SINK@ toggle"
     },
     "bluetooth": {
@@ -68,7 +68,7 @@
         "format-wifi": "󰤨 {essid}",
         "format-ethernet": "󰈀 Ethernet",
         "format-disconnected": "󰤭 Disconnected",
-        "on-click": "uwsm app -- kitty -e nmtui"
+        "on-click": "pkill -x nm-connection-e || uwsm app -- nm-connection-editor"
     },
     "battery": {
         "states": {
