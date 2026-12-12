@@ -12,15 +12,4 @@
 	<startup-notify/>
 	<directories/>
 </action>
-<action>
-	<icon>archive-extract</icon>
-	<name>Extract Folder</name>
-	<submenu></submenu>
-	<unique-id>1794786094176628-1</unique-id>
-	<command>peazip -ext2folder %F</command>
-	<description>extract in a folder with peazip</description>
-	<range>*</range>
-	<patterns>*.zip;*.rar;*.7z;*.tar*;*.gz;*.xz;*.bz2</patterns>
-	<other-files/>
-</action>
 </actions>
