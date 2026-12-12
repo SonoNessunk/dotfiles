@@ -1,0 +1,230 @@
+/* Palette Graphite Black */
+@define-color bg-main #1e1e1e;
+@define-color bg-module #282828;
+@define-color bg-hover #333333;
+@define-color bg-active #454545;
+@define-color border-color #3a3a3a;
+@define-color text-primary #e4e4e4;
+@define-color text-secondary #9e9e9e;
+@define-color urgent-bg #3d2626;
+@define-color urgent-border #8c4343;
+
+* {
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 13px;
+  color: @text-primary;
+}
+
+/* Centro Notifiche */
+.control-center {
+  background-color: @bg-main;
+  border: 1px solid @border-color;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+}
+
+.control-center-list {
+  background: transparent;
+}
+
+.control-center-list-placeholder {
+  opacity: 0.4;
+}
+
+/* Singole Notifiche (sia popup che nel centro) */
+.notification-row {
+  outline: none;
+  margin-bottom: 6px;
+}
+
+.notification {
+  background-color: @bg-module;
+  border: 1px solid @border-color;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 4px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.notification.critical {
+  background-color: @urgent-bg;
+  border: 1px solid @urgent-border;
+}
+
+.notification-content {
+  background: transparent;
+}
+
+.summary {
+  font-weight: bold;
+  font-size: 13px;
+  color: @text-primary;
+}
+
+.time {
+  font-size: 11px;
+  color: @text-secondary;
+  margin-right: 18px;
+}
+
+.body {
+  font-size: 12px;
+  color: @text-secondary;
+  margin-top: 4px;
+}
+
+/* Pulsante chiusura notifica */
+.close-button {
+  background-color: @bg-hover;
+  color: @text-secondary;
+  border-radius: 6px;
+  padding: 2px;
+  margin: 4px;
+  border: none;
+}
+
+.close-button:hover {
+  background-color: @bg-active;
+  color: @text-primary;
+}
+
+/* Azioni sotto le notifiche */
+.notification-action {
+  background-color: @bg-hover;
+  border: 1px solid @border-color;
+  border-radius: 6px;
+  margin-top: 8px;
+  padding: 4px 8px;
+}
+
+.notification-action:hover {
+  background-color: @bg-active;
+}
+
+/* Widget: Titolo + Pulisci tutto */
+.widget-title {
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.widget-title > button {
+  background-color: @bg-module;
+  border: 1px solid @border-color;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.widget-title > button:hover {
+  background-color: @bg-hover;
+}
+
+/* Widget: Non Disturbare */
+.widget-dnd {
+  background-color: @bg-module;
+  border: 1px solid @border-color;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.widget-dnd > switch {
+  background-color: @bg-main;
+  border: 1px solid @border-color;
+  border-radius: 12px;
+}
+
+.widget-dnd > switch:checked {
+  background-color: @bg-active;
+}
+
+.widget-dnd > switch slider {
+  background-color: @text-primary;
+  border-radius: 50%;
+}
+
+/* Widget: MPRIS (Media Player) */
+.widget-mpris {
+  background-color: @bg-module;
+  border: 1px solid @border-color;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.widget-mpris-title {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.widget-mpris-subtitle {
+  font-size: 11px;
+  color: @text-secondary;
+}
+
+.widget-mpris button {
+  background-color: transparent;
+  border-radius: 6px;
+  padding: 4px;
+}
+
+.widget-mpris button:hover {
+  background-color: @bg-hover;
+}
+
+/* Widget: Volume e Luminosità */
+.widget-volume,
+.widget-backlight {
+  background-color: @bg-module;
+  border: 1px solid @border-color;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+scale trough {
+  background-color: @bg-main;
+  border-radius: 6px;
+  min-height: 6px;
+}
+
+scale highlight {
+  background-color: @text-primary;
+  border-radius: 6px;
+}
+
+scale slider {
+  background-color: @text-primary;
+  border-radius: 50%;
+  min-width: 14px;
+  min-height: 14px;
+  margin: -4px 0;
+}
+
+/* Widget: Griglia Pulsanti Rapidi */
+.widget-buttons-grid {
+  background-color: @bg-module;
+  border: 1px solid @border-color;
+  border-radius: 8px;
+  padding: 6px;
+  margin-bottom: 8px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+  background-color: @bg-main;
+  border: 1px solid @border-color;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 3px;
+  font-size: 15px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+  background-color: @bg-hover;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:checked {
+  background-color: @bg-active;
+}
