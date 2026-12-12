@@ -1,0 +1,52 @@
+/* Palette Graphite Black */
+@define-color bg-overlay rgba(18, 18, 18, 0.85);
+@define-color bg-button #242424;
+@define-color bg-hover #333333;
+@define-color border-color #3a3a3a;
+@define-color border-focus #6e6e6e;
+@define-color text-primary #e4e4e4;
+
+* {
+    background-image: none;
+    box-shadow: none;
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+window {
+    background-color: @bg-overlay;
+}
+
+button {
+    color: @text-primary;
+    background-color: @bg-button;
+    border: 1px solid @border-color;
+    border-radius: 12px;
+    background-repeat: no-repeat;
+    background-position: center 35%;
+    background-size: 28%;
+    margin: 12px;
+    transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+
+button:focus,
+button:active,
+button:hover {
+    background-color: @bg-hover;
+    border: 1px solid @border-focus;
+    outline-style: none;
+}
+
+/* Icone Graphite ricolorate */
+#shutdown {
+    background-image: image(url("icons/shutdown.svg"));
+}
+
+#reboot {
+    background-image: image(url("icons/reboot.svg"));
+}
+
+#logout {
+    background-image: image(url("icons/logout.svg"));
+}

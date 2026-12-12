@@ -24,7 +24,6 @@ hl.window_rule({
     no_focus = true,
 })
 
-
 hl.window_rule({
     name  = "move-hyprland-run",
     match = { class = "hyprland-run" },
@@ -33,11 +32,26 @@ hl.window_rule({
     float = true,
 })
 
+
+-- SYSTEM --
+
 hl.window_rule({
 	name = "NetworkManager Connection Editor",
 	match = { class = "nm-connection-editor" },
 	float = true,
 })
+
+hl.window_rule({
+	name = "Bluetooth TUI",
+	match = {
+		class = "floating-bluetui",
+		title = "bluetui"
+	},
+	float = true,
+})
+
+
+-- PEAZIP -- 
 
 hl.window_rule({
 	name = "Peazip",
@@ -51,17 +65,24 @@ hl.window_rule({
 	float = true,
 })
 
-hl.window_rule({
-	name = "KDE Calculator",
-	match = { class = "org.kde.kalk" },
-	float = true,
-})
+
+-- FireFox --
 
 hl.window_rule({
 	name = "Picture-in-Picture",
 	match = { title = "Picture-in-Picture" },
 	float = true,
 })
+
+hl.window_rule({
+	name = "Firefox Download Library",
+	match = { title = "Library" },
+	size = { 1000, 580 },
+	float = true,
+})
+
+
+-- Thunar --
 
 hl.window_rule({
 	name = "Thunar Rename Dialog",
@@ -76,33 +97,35 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	name = "Firefox Download Library",
-	match = { title = "Library" },
-	size = { 1000, 580 },
-	float = true,
-})
-
-hl.window_rule({
 	name = "Thunar File Operation Progress Dialog",
 	match = { title = "File Operation Progress" },
 	float = true,
 })
 
+
+-- STEAM --
+
 hl.window_rule({
-	name = "Friend List Steam",
+	name = "Steam Popups",
 	match = {
-		class = "steam",
-		title = "Friends List"
+		class = "^(steam)$",
+		title = "negative:^([Ss]team)$",
 	},
 	float = true,
 })
 
+
+-- Random --
+
 hl.window_rule({
-	name = "Bluetooth TUI",
-	match = {
-		class = "floating-bluetui",
-		title = "bluetui"
-	},
+	name = "XDG GTK Portal",
+	match = { class = "xdg-desktop-portal-gtk" },
+	float = true,
+})
+
+hl.window_rule({
+	name = "KDE Calculator",
+	match = { class = "org.kde.kalk" },
 	float = true,
 })
 

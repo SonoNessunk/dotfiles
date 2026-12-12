@@ -1,0 +1,15 @@
+{
+    "label" : "shutdown",
+    "action" : "systemctl poweroff",
+    "text" : "Shutdown",
+}
+{
+    "label" : "reboot",
+    "action" : "systemctl reboot",
+    "text" : "Reboot",
+}
+{
+    "label" : "logout",
+    "action" : "uwsm stop || hyprctl dispatch exit",
+    "text" : "Logout",
+}
