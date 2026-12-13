@@ -15,10 +15,11 @@
         "clock"
     ],
     "modules-right": [
-		"tray",
+        "tray",
         "pulseaudio",
         "bluetooth",
         "network",
+        "power-profiles-daemon",
         "battery",
         "custom/notification"
     ],
@@ -69,6 +70,17 @@
         "format-ethernet": "󰈀 Ethernet",
         "format-disconnected": "󰤭 Disconnected",
         "on-click": "pkill -x nm-connection-e || uwsm app -- nm-connection-editor"
+    },
+    "power-profiles-daemon": {
+      "format": "{icon}",
+      "tooltip-format": "Power profile: {profile}\nCPU driver: {cpu_driver}\nPlatform driver: {platform_driver}",
+      "tooltip": true,
+      "format-icons": {
+        "default": "",
+        "performance": "",
+        "balanced": "",
+        "power-saver": ""
+      }
     },
     "battery": {
         "states": {

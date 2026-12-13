@@ -1,7 +1,7 @@
 * {
     border: none;
     border-radius: 0;
-    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-family: "JetBrainsMono Nerd Font Propo", sans-serif;
     font-weight: bold;
     font-size: 14px;
     min-height: 0;
@@ -17,6 +17,7 @@ window#waybar {
 #pulseaudio,
 #bluetooth,
 #network,
+#power-profiles-daemon,
 #battery,
 #custom-launcher,
 #custom-notification {
@@ -41,7 +42,7 @@ window#waybar {
 #custom-launcher {
     color: #ffffff;
     font-size: 14px;
-    padding: 2px 12px 2px 9px;
+    padding: 2px 12px 2px 12px;
 }
 
 #custom-notification {
@@ -96,20 +97,4 @@ window#waybar {
 
 #battery.warning:not(.charging) {
     color: #e5c07b;
-}
-
-#battery.critical:not(.charging) {
-    background-color: #e06c75;
-    color: #121212;
-}
-
-tooltip {
-    background-color: #242424;
-    border: 1px solid #383838;
-    border-radius: 8px;
-}
-
-tooltip label {
-    color: #dcdcdc;
-    padding: 4px 8px;
 }
