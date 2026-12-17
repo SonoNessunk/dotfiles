@@ -517,7 +517,7 @@
             "id": "pipewire-screen-capture-source",
             "versioned_id": "pipewire-screen-capture-source",
             "settings": {
-                "RestoreToken": "WtxzVwAZyg0fDRqKYtn3dw"
+                "RestoreToken": ""
             },
             "mixers": 0,
             "sync": 0,
@@ -1636,9 +1636,11 @@
     "transition_duration": 300,
     "transitions": [
         {
-            "name": "Stinger",
-            "id": "obs_stinger_transition",
-            "settings": {}
+            "name": "Slide Right",
+            "id": "slide_transition",
+            "settings": {
+                "direction": "left"
+            }
         },
         {
             "name": "Slide Left",
@@ -1648,11 +1650,9 @@
             }
         },
         {
-            "name": "Slide Right",
-            "id": "slide_transition",
-            "settings": {
-                "direction": "left"
-            }
+            "name": "Stinger",
+            "id": "obs_stinger_transition",
+            "settings": {}
         }
     ],
     "quick_transitions": [
