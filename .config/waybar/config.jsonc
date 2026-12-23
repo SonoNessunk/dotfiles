@@ -69,7 +69,7 @@
         "format-wifi": "󰤨 {essid}",
         "format-ethernet": "󰈀 Ethernet",
         "format-disconnected": "󰤭 Disconnected",
-        "on-click": "pkill -x nm-connection-e || uwsm app -- nm-connection-editor"
+        "on-click": "pkill -x nmrs-gui || uwsm app -- nmrs-gui"
     },
     "power-profiles-daemon": {
       "format": "{icon}",

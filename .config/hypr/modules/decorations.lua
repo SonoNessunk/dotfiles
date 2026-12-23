@@ -7,9 +7,9 @@ hl.config({
         gaps_in  = 5,
         gaps_out = 10,
 
-		snap = {
-			enabled = true,
-		},
+        snap = {
+            enabled = true,
+        },
 
         border_size = 1,
 
@@ -38,8 +38,8 @@ hl.config({
 
         blur = {
             enabled   = true,
-            size      = 10,
-            passes    = 2,
+            size      = 1,
+            passes    = 4,
             vibrancy  = 0.1696,
         },
     },
